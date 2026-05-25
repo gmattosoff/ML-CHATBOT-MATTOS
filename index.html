@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioVida Clínica - Biomedicina</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container d-flex align-items-center justify-content-between">
+            <a href="#" class="navbar-brand text-white d-flex align-items-center">
+                <i class="fas fa-microscope logo-icon"></i>
+                <h1 class="m-0 ml-2">BioVida</h1>
+            </a>
+            <nav>
+                <a href="#sobre" class="btn btn-outline-light scroll-link">Sobre</a>
+                <a href="#servicos" class="btn btn-outline-light scroll-link">Serviços</a>
+                <a href="#exames" class="btn btn-outline-light scroll-link">Exames</a>
+                <a href="#equipe" class="btn btn-outline-light scroll-link">Equipe</a>
+                <a href="#contato" class="btn btn-outline-light scroll-link">Contato</a>
+            </nav>
+            <button class="navbar-toggler d-md-none" id="menuToggle">
+                <i class="fas fa-bars text-white"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <h2 class="hero-title">Cuidando da sua saúde com ciência e tecnologia</h2>
+            <p class="hero-subtitle">Clínica de Biomedicina com exames laboratoriais de alta precisão, análises clínicas e atendimento humanizado.</p>
+            <a href="#servicos" class="btn btn-hero scroll-link">Conheça Nossos Serviços</a>
+            <button class="btn btn-hero-chat" id="heroChat">
+                <i class="fas fa-comments"></i> Fale com Nosso Assistente
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Sobre -->
+        <section id="sobre" class="section-block">
+            <div class="container">
+                <h2 class="section-title">Sobre a BioVida</h2>
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p>A <strong>BioVida Clínica</strong> é referência em biomedicina, oferecendo serviços laboratoriais de excelência com tecnologia de ponta. Nossa equipe de biomédicos altamente qualificados está comprometida em fornecer diagnósticos precisos e confiáveis.</p>
+                        <p>Fundada com a missão de democratizar o acesso a exames de qualidade, atuamos nas áreas de análises clínicas, microbiologia, biologia molecular, citologia e muito mais.</p>
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">Anos de Experiência</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">50k+</span>
+                                <span class="stat-label">Exames Realizados</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">98%</span>
+                                <span class="stat-label">Satisfação</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=600" alt="Laboratório moderno" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços -->
+        <section id="servicos" class="section-block section-alt">
+            <div class="container">
+                <h2 class="section-title">Nossos Serviços</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-vial"></i></div>
+                            <h4>Análises Clínicas</h4>
+                            <p>Hemograma completo, glicemia, colesterol, triglicerídeos, função renal e hepática, e mais de 200 tipos de exames laboratoriais.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-dna"></i></div>
+                            <h4>Biologia Molecular</h4>
+                            <p>Exames de PCR, testes genéticos, identificação de patógenos e diagnósticos moleculares com alta sensibilidade e especificidade.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-microscope"></i></div>
+                            <h4>Microbiologia</h4>
+                            <p>Culturas bacterianas, antibiogramas, pesquisa de fungos e parasitologia para diagnóstico preciso de infecções.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+                            <h4>Imunologia</h4>
+                            <p>Sorologias, dosagem de anticorpos, testes alérgicos e marcadores autoimunes para avaliação do sistema imunológico.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-baby"></i></div>
+                            <h4>Citologia</h4>
+                            <p>Exames citopatológicos, Papanicolau, análise de líquidos corporais e punções para detecção precoce de alterações celulares.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fas fa-syringe"></i></div>
+                            <h4>Toxicologia</h4>
+                            <p>Exames toxicológicos, dosagem de medicamentos, pesquisa de substâncias e monitoramento terapêutico.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exames -->
+        <section id="exames" class="section-block">
+            <div class="container">
+                <h2 class="section-title">Exames Mais Solicitados</h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="exam-list">
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>Hemograma Completo</h5>
+                                    <p>Avaliação geral das células sanguíneas - Resultado em 24h</p>
+                                </div>
+                            </div>
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>Glicemia em Jejum</h5>
+                                    <p>Controle de diabetes e pré-diabetes - Resultado em 24h</p>
+                                </div>
+                            </div>
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>Perfil Lipídico</h5>
+                                    <p>Colesterol total, HDL, LDL e triglicerídeos - Resultado em 24h</p>
+                                </div>
+                            </div>
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>TSH e T4 Livre</h5>
+                                    <p>Função tireoidiana - Resultado em 48h</p>
+                                </div>
+                            </div>
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>Urina Tipo I (EAS)</h5>
+                                    <p>Avaliação do trato urinário - Resultado em 24h</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="exam-list">
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>PCR (Proteína C-Reativa)</h5>
+                                    <p>Marcador inflamatório - Resultado em 24h</p>
+                                </div>
+                            </div>
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>Função Renal</h5>
+                                    <p>Ureia e creatinina - Resultado em 24h</p>
+                                </div>
+                            </div>
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>Hepatograma</h5>
+                                    <p>TGO, TGP, Gama GT e bilirrubinas - Resultado em 48h</p>
+                                </div>
+                            </div>
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>Vitamina D</h5>
+                                    <p>Dosagem de 25-hidroxivitamina D - Resultado em 72h</p>
+                                </div>
+                            </div>
+                            <div class="exam-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <h5>PSA (Antígeno Prostático)</h5>
+                                    <p>Marcador prostático masculino - Resultado em 48h</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <button class="btn btn-primary btn-lg" id="examChatBtn">
+                        <i class="fas fa-comments"></i> Dúvidas sobre Exames? Pergunte ao Assistente
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equipe -->
+        <section id="equipe" class="section-block section-alt">
+            <div class="container">
+                <h2 class="section-title">Nossa Equipe</h2>
+                <div class="row">
+                    <div class="col-md-3 mb-4">
+                        <div class="team-card">
+                            <div class="team-avatar"><i class="fas fa-user-md"></i></div>
+                            <h5>Dra. Ana Silva</h5>
+                            <p class="team-role">Biomédica - CRBM 12345</p>
+                            <p>Especialista em Análises Clínicas e Hematologia</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="team-card">
+                            <div class="team-avatar"><i class="fas fa-user-md"></i></div>
+                            <h5>Dr. Carlos Mendes</h5>
+                            <p class="team-role">Biomédico - CRBM 67890</p>
+                            <p>Especialista em Biologia Molecular e Genética</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="team-card">
+                            <div class="team-avatar"><i class="fas fa-user-md"></i></div>
+                            <h5>Dra. Beatriz Costa</h5>
+                            <p class="team-role">Biomédica - CRBM 11223</p>
+                            <p>Especialista em Microbiologia e Imunologia</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="team-card">
+                            <div class="team-avatar"><i class="fas fa-user-md"></i></div>
+                            <h5>Dr. Rafael Lima</h5>
+                            <p class="team-role">Biomédico - CRBM 44556</p>
+                            <p>Especialista em Toxicologia e Citologia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preparo para Exames -->
+        <section id="preparo" class="section-block">
+            <div class="container">
+                <h2 class="section-title">Preparo para Exames</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="prep-card">
+                            <div class="prep-icon"><i class="fas fa-utensils"></i></div>
+                            <h5>Jejum</h5>
+                            <p>Para exames de sangue como glicemia e perfil lipídico, recomenda-se jejum de 8 a 12 horas. Água pode ser ingerida normalmente.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="prep-card">
+                            <div class="prep-icon"><i class="fas fa-pills"></i></div>
+                            <h5>Medicamentos</h5>
+                            <p>Informe ao biomédico todos os medicamentos que está utilizando. Alguns podem interferir nos resultados dos exames.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="prep-card">
+                            <div class="prep-icon"><i class="fas fa-clock"></i></div>
+                            <h5>Horário</h5>
+                            <p>Coletas de sangue são realizadas preferencialmente pela manhã. Agende seu horário com antecedência para maior conforto.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="section-block section-alt">
+            <div class="container">
+                <h2 class="section-title">Entre em Contato</h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <input type="text" class="form-control" id="nome" placeholder="Seu nome completo" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" class="form-control" id="email" placeholder="Seu e-mail" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" class="form-control" id="telefone" placeholder="Seu telefone">
+                            </div>
+                            <div class="form-group">
+                                <select class="form-control" id="assunto">
+                                    <option value="">Selecione o assunto</option>
+                                    <option value="agendamento">Agendamento de Exames</option>
+                                    <option value="resultados">Resultados de Exames</option>
+                                    <option value="convenios">Convênios</option>
+                                    <option value="duvidas">Dúvidas Gerais</option>
+                                    <option value="outros">Outros</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea class="form-control" id="mensagem" rows="4" placeholder="Sua mensagem"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+                        </form>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h5>Endereço</h5>
+                                    <p>Rua da Saúde, 1234 - Centro<br>São Paulo - SP, 01000-000</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h5>Telefone</h5>
+                                    <p>(11) 4701-5678</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h5>E-mail</h5>
+                                    <p>contato@biovida.com.br</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h5>Horário de Funcionamento</h5>
+                                    <p>Segunda a Sexta: 6h às 18h<br>Sábado: 6h às 12h</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5><i class="fas fa-microscope"></i> BioVida Clínica</h5>
+                    <p>Excelência em Biomedicina e Análises Clínicas</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <h5>Redes Sociais</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 text-right">
+                    <h5>Responsável Técnico</h5>
+                    <p>Dra. Ana Silva - CRBM 12345<br>CRBm/SP</p>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0">&copy; 2024 BioVida Clínica. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-container" class="chatbot-container">
+        <!-- Chatbot Toggle Button -->
+        <button id="chatbot-toggle" class="chatbot-toggle" aria-label="Abrir chat">
+            <i class="fas fa-comments"></i>
+            <span class="chat-notification" id="chatNotification">1</span>
+        </button>
+
+        <!-- Chatbot Window -->
+        <div id="chatbot-window" class="chatbot-window">
+            <!-- Chatbot Header -->
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">
+                        <i class="fas fa-robot"></i>
+                        <span class="status-dot online"></span>
+                    </div>
+                    <div>
+                        <h6>BioAssistente</h6>
+                        <span class="chatbot-status">Online - Pronto para ajudar</span>
+                    </div>
+                </div>
+                <div class="chatbot-header-actions">
+                    <button id="chatbot-clear" title="Limpar conversa"><i class="fas fa-trash-alt"></i></button>
+                    <button id="chatbot-minimize" title="Minimizar"><i class="fas fa-minus"></i></button>
+                    <button id="chatbot-close" title="Fechar"><i class="fas fa-times"></i></button>
+                </div>
+            </div>
+
+            <!-- Chatbot Messages -->
+            <div id="chatbot-messages" class="chatbot-messages">
+                <!-- Messages will be inserted here dynamically -->
+            </div>
+
+            <!-- Quick Replies -->
+            <div id="quick-replies" class="quick-replies">
+                <!-- Quick reply buttons will be inserted here -->
+            </div>
+
+            <!-- Chatbot Input -->
+            <div class="chatbot-input-area">
+                <div class="chatbot-input-wrapper">
+                    <input type="text" id="chatbot-input" placeholder="Digite sua mensagem..." autocomplete="off">
+                    <button id="chatbot-send" aria-label="Enviar">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="chatbot-powered">
+                    <i class="fas fa-microscope"></i> BioVida Assistente Virtual
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
